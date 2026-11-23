@@ -1,0 +1,44 @@
+# TruckStart USA MVP
+
+Flutter starter app for comparing U.S. trucking job offers and checking
+carriers. The app currently includes a basic monthly income calculator.
+
+## Requirements
+
+- Flutter SDK
+- Dart SDK included with Flutter
+
+## Run
+
+From this directory:
+
+```sh
+flutter pub get
+flutter run
+```
+
+The Flutter SDK generates platform runner folders when a device target is
+configured. To add Android, iOS, and web runners to this project, run:
+
+```sh
+flutter create --platforms android,ios,web .
+```
+
+Run the widget tests:
+
+```sh
+flutter test
+```
+
+## Current scope
+
+- Monthly estimate: pay per paid mile minus user-entered expenses.
+- Manual carrier-check guidance for FMCSA SAFER and Licensing & Insurance.
+- No automatic FMCSA lookup, tax calculation, or employment-status decision.
+
+The calculator excludes taxes, benefits, unpaid miles, detention, layover, and
+other unentered amounts. Its result is an estimate before taxes, not a promise
+of earnings. Verify a carrier directly with official FMCSA sources:
+
+- https://safer.fmcsa.dot.gov/
+- https://li-public.fmcsa.dot.gov/

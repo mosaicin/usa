@@ -1,31 +1,37 @@
 # TruckStart USA MVP
 
 Flutter starter app for comparing U.S. trucking job offers and checking
-carriers. The app currently includes a basic monthly income calculator and a comparison
-of two offers using the same inputs.
+carriers. The app currently includes a basic monthly income calculator and a
+comparison of two offers using the same inputs.
 
 ## Requirements
 
-- Flutter SDK
-- Dart SDK included with Flutter
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) (includes Dart)
+- A configured Android emulator/device, or Chrome for web
 
 ## Run
 
-From this directory:
-
-```sh
-flutter pub get
-flutter run
-```
-
-The Flutter SDK generates platform runner folders when a device target is
-configured. To add Android, iOS, and web runners to this project, run:
+Open a terminal in this directory. Generate the platform runner folders once,
+then fetch packages:
 
 ```sh
 flutter create --platforms android,ios,web .
+flutter pub get
 ```
 
-Run the widget tests:
+Run on the currently selected device:
+
+```sh
+flutter run
+```
+
+To run in Chrome:
+
+```sh
+flutter run -d chrome
+```
+
+To run the tests:
 
 ```sh
 flutter test

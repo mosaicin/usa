@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:usa_trucker_mvp/features/offer_comparison/offer_comparison_page.dart';
 
 void main() {
   runApp(const TruckerApp());
@@ -76,6 +77,17 @@ class HomePage extends StatelessWidget {
             onTap: () => Navigator.of(context).push(
               MaterialPageRoute<void>(
                 builder: (_) => const IncomeCalculatorPage(),
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          _FeatureCard(
+            icon: Icons.compare_arrows,
+            title: 'Сравнить предложения',
+            description: 'Сопоставь остаток до налогов по двум вариантам',
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const OfferComparisonPage(),
               ),
             ),
           ),

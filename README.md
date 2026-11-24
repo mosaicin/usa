@@ -1,7 +1,8 @@
 # TruckStart USA MVP
 
 Flutter starter app for comparing U.S. trucking job offers and checking
-carriers. The app currently includes a basic monthly income calculator.
+carriers. The app currently includes a basic monthly income calculator and a comparison
+of two offers using the same inputs.
 
 ## Requirements
 
@@ -33,6 +34,7 @@ flutter test
 ## Current scope
 
 - Monthly estimate: pay per paid mile minus user-entered expenses.
+- Side-by-side comparison of two monthly estimates before taxes.
 - Manual carrier-check guidance for FMCSA SAFER and Licensing & Insurance.
 - No automatic FMCSA lookup, tax calculation, or employment-status decision.
 

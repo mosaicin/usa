@@ -116,8 +116,6 @@ class HomePage extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 24),
-          _SupportCard(),
-          const SizedBox(height: 24),
           Card(
             color: Theme.of(context).colorScheme.secondaryContainer,
             child: const Padding(
@@ -130,66 +128,6 @@ class HomePage extends StatelessWidget {
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-class _SupportCard extends StatelessWidget {
-  const _SupportCard();
-
-  Future<void> _showSupportDetails(BuildContext context) async {
-    await showDialog<void>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: const Text('Поддержать проект'),
-        content: const Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text('Карта для перевода в приложении OZON:'),
-            SizedBox(height: 12),
-            SelectableText(
-              '2204 **** **** 5379',
-              style: TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-                letterSpacing: 1,
-              ),
-            ),
-            SizedBox(height: 12),
-            Text(
-              'Полный номер показывается владельцу при переводе через '
-              'приложение банка или OZON.',
-            ),
-          ],
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(),
-            child: const Text('Закрыть'),
-          ),
-        ],
-      ),
-    );
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      color: Theme.of(context).colorScheme.primaryContainer,
-      child: ListTile(
-        contentPadding: const EdgeInsets.symmetric(
-          horizontal: 18,
-          vertical: 10,
-        ),
-        leading: const Icon(Icons.favorite_outline),
-        title: const Text('Поддержать проект'),
-        subtitle: const Text(
-          'Помогите серверу и новым функциям — карта OZON 2204 **** **** 5379',
-        ),
-        trailing: const Icon(Icons.open_in_new),
-        onTap: () => _showSupportDetails(context),
       ),
     );
   }

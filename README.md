@@ -105,21 +105,6 @@ flutter test
 - [FMCSA SAFER](https://safer.fmcsa.dot.gov/)
 - [Licensing & Insurance](https://li-public.fmcsa.dot.gov/)
 
-## Поддержать проект
-
-TruckStart USA создаётся как независимый open-source инструмент. Поддержка
-поможет оплачивать хостинг, тестирование на устройствах и разработку следующих
-функций.
-
-<div align="center">
-
-**Карта OZON: `2204 **** **** 5379`**
-
-</div>
-
-> Наиболее полезные способы участия:
-> звезда репозитория, тестирование, issue с ошибкой или pull request.
-
 ## Участие
 
 Pull request-ы приветствуются:

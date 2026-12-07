@@ -1,52 +1,137 @@
-# TruckStart USA MVP
+<div align="center">
 
-Flutter starter app for comparing U.S. trucking job offers and checking
-carriers. The app currently includes a basic monthly income calculator and a
-comparison of two offers using the same inputs.
+<img src="docs/assets/truckstart-banner.svg" alt="TruckStart USA — работа за рулём с ясными цифрами" width="100%">
 
-## Requirements
+# TruckStart USA
 
-- [Flutter SDK](https://docs.flutter.dev/get-started/install) (includes Dart)
-- A configured Android emulator/device, or Chrome for web
+**Инструменты для водителя: считай доход, сравнивай предложения и проверяй договор до подписания.**
 
-## Run
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)](https://dart.dev/)
+[![Platform](https://img.shields.io/badge/platform-Web%20%7C%20Android%20%7C%20iOS-informational)](#запуск)
 
-Open a terminal in this directory. Generate the platform runner folders once,
-then fetch packages:
+<a href="https://github.com/mosaicin/usa/issues/new">
+  Предложить функцию
+</a>
+·
+<a href="https://github.com/mosaicin/usa/issues">
+  Сообщить о проблеме
+</a>
 
-```sh
-flutter create --platforms android,ios,web .
+</div>
+
+---
+
+## Зачем TruckStart USA
+
+Трудно принять решение по перегруженным ставкам и мелкому шрифту договора.
+TruckStart превращает ключевые цифры предложения в понятную месячную оценку.
+
+| Функция | Что делает |
+|---|---|
+| **Расчёт дохода** | Считает оплату за оплаченные мили с учётом введённых расходов |
+| **Сравнение предложений** | Показывает разницу между двумя вариантами до налогов |
+| **Проверка перевозчика** | Ведёт к официальным базам FMCSA и объясняет, что проверить |
+| **Чек-лист договора** | Помогает не пропустить ставку, удержания и оплату простоя |
+
+<div align="center">
+
+### Сравнивай предложения до подписания
+
+<img src="docs/assets/feature-comparison.svg" alt="Сравнение двух предложений о работе" width="49%">
+<img src="docs/assets/feature-carrier.svg" alt="Проверка перевозчика в базах FMCSA" width="49%">
+
+### Не пропускай важные условия договора
+
+<img src="docs/assets/feature-contract.svg" alt="Чек-лист проверки договора" width="49%">
+
+</div>
+
+## Почему проект стоит попробовать
+
+- Быстрое и понятное мобильное UX
+- Без скрытых расчётов и обещаний заработка
+- Ссылки на официальные источники проверки компании
+- Основан на реальных вопросах водителей перед подписанием
+- Легко развивать: Flutter, единый код и понятная структура
+
+## Roadmap
+
+- [ ] Сохранение и сравнение нескольких предложений
+- [ ] История расчётов
+- [ ] Автоматическая проверка перевозчиков через API
+- [ ] Расчёт налогов и рабочих расходов
+- [ ] Тёмная тема
+- [ ] Английская и русская локализация
+- [ ] Экспорт расчёта в PDF или изображение
+
+Предлагайте следующую функцию в
+[GitHub Issues](https://github.com/mosaicin/usa/issues).
+
+## Запуск
+
+### Требования
+
+- Flutter SDK
+- Chrome для веб-запуска или настроенный Android/iOS-эмулятор
+
+### Локальная разработка
+
+```bash
 flutter pub get
-```
-
-Run on the currently selected device:
-
-```sh
-flutter run
-```
-
-To run in Chrome:
-
-```sh
 flutter run -d chrome
 ```
 
-To run the tests:
+Для генерации платформенных папок:
 
-```sh
+```bash
+flutter create --platforms android,ios,web .
+```
+
+### Тесты
+
+```bash
 flutter test
 ```
 
-## Current scope
+## Важная информация
 
-- Monthly estimate: pay per paid mile minus user-entered expenses.
-- Side-by-side comparison of two monthly estimates before taxes.
-- Manual carrier-check guidance for FMCSA SAFER and Licensing & Insurance.
-- No automatic FMCSA lookup, tax calculation, or employment-status decision.
+Расчёт исключает налоги, льготы, неоплаченные мили, detention, layover и любые
+расходы, которые пользователь не указал. Результат — оценка до налогов, а не
+гарантия заработка.
 
-The calculator excludes taxes, benefits, unpaid miles, detention, layover, and
-other unentered amounts. Its result is an estimate before taxes, not a promise
-of earnings. Verify a carrier directly with official FMCSA sources:
+Приложение пока не проверяет перевозчиков автоматически. Для ручной проверки:
 
-- https://safer.fmcsa.dot.gov/
-- https://li-public.fmcsa.dot.gov/
+- [FMCSA SAFER](https://safer.fmcsa.dot.gov/)
+- [Licensing & Insurance](https://li-public.fmcsa.dot.gov/)
+
+## Поддержать проект
+
+TruckStart USA создаётся как независимый open-source инструмент. Поддержка
+поможет оплачивать хостинг, тестирование на устройствах и разработку следующих
+функций.
+
+> Наиболее полезные способы участия:
+> звезда репозитория, тестирование, issue с ошибкой или pull request.
+
+Если вы хотите предложить конкретную цель сбора или добавить страницу поддержки,
+укажите ссылку на Boosty, Patreon, Ko-fi или иной сервис — ссылку можно показать
+прямо в README.
+
+## Участие
+
+Pull request-ы приветствуются:
+
+1. Сделайте fork репозитория
+2. Создайте ветку: `git checkout -b feature/my-feature`
+3. Зафиксируйте изменения: `git commit -m "Добавлена новая функция"`
+4. Отправьте ветку: `git push origin feature/my-feature`
+5. Откройте pull request
+
+---
+
+<div align="center">
+
+Если проект полезен — поставьте репозиторию ⭐
+
+</div>

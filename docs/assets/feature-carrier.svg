@@ -1,0 +1,26 @@
+<svg width="900" height="520" viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EDF4FA"/>
+      <stop offset="1" stop-color="#D8E7EF"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" rx="24" fill="url(#bg)"/>
+  <rect x="54" y="54" width="792" height="412" rx="22" fill="white"/>
+  <circle cx="118" cy="112" r="30" fill="#176B5B"/>
+  <path d="M105 113l9 9 18-22" fill="none" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="168" y="120" fill="#17372F" font-family="Arial, sans-serif" font-size="26" font-weight="800">Проверка перевозчика</text>
+  <text x="92" y="172" fill="#647A73" font-family="Arial, sans-serif" font-size="16">Что проверить в официальных базах FMCSA</text>
+  <rect x="92" y="202" width="716" height="82" rx="16" fill="#F3F7F5" stroke="#DDE7E3"/>
+  <circle cx="130" cy="243" r="18" fill="#176B5B"/>
+  <text x="124" y="249" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="800">1</text>
+  <text x="165" y="236" fill="#17372F" font-family="Arial, sans-serif" font-size="17" font-weight="700">Статус и рейтинг безопасности</text>
+  <text x="165" y="261" fill="#647A73" font-family="Arial, sans-serif" font-size="14">Открой SAFER и проверь данные компании</text>
+  <rect x="92" y="298" width="716" height="82" rx="16" fill="#F3F7F5" stroke="#DDE7E3"/>
+  <circle cx="130" cy="339" r="18" fill="#176B5B"/>
+  <text x="124" y="345" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="800">2</text>
+  <text x="165" y="332" fill="#17372F" font-family="Arial, sans-serif" font-size="17" font-weight="700">Разрешение и страхование</text>
+  <text x="165" y="357" fill="#647A73" font-family="Arial, sans-serif" font-size="14">Проверь Licensing &amp; Insurance перед подписанием</text>
+  <rect x="92" y="396" width="716" height="48" rx="24" fill="#176B5B"/>
+  <text x="324" y="427" fill="white" font-family="Arial, sans-serif" font-size="17" font-weight="700">Перейти к официальным базам</text>
+</svg>

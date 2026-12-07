@@ -1,0 +1,45 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12372F"/>
+      <stop offset="1" stop-color="#176B5B"/>
+    </linearGradient>
+    <linearGradient id="card" x1="700" y1="70" x2="1080" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EDF7F3"/>
+    </linearGradient>
+    <filter id="shadow" x="650" y="40" width="450" height="350" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#09251F" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="1120" cy="-20" r="220" fill="#8DE0C3" fill-opacity=".10"/>
+  <circle cx="70" cy="400" r="180" fill="#B7EDDA" fill-opacity=".07"/>
+
+  <g transform="translate(64 54)">
+    <rect width="52" height="52" rx="14" fill="#B7EDDA"/>
+    <path d="M14 31H39M27 14V38" stroke="#12372F" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="132" y="88" fill="#B7EDDA" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">TRUCKSTART USA</text>
+  <text x="64" y="166" fill="white" font-family="Arial, sans-serif" font-size="58" font-weight="800">Работа за рулём</text>
+  <text x="64" y="228" fill="white" font-family="Arial, sans-serif" font-size="58" font-weight="800">с ясными цифрами</text>
+  <text x="64" y="278" fill="#CFEAE1" font-family="Arial, sans-serif" font-size="22">Считай доход · Сравнивай предложения · Проверяй договор</text>
+
+  <g filter="url(#shadow)">
+    <rect x="680" y="56" width="436" height="308" rx="24" fill="url(#card)"/>
+  </g>
+  <rect x="680" y="56" width="436" height="56" rx="24" fill="#F8FBFA"/>
+  <circle cx="708" cy="84" r="7" fill="#DF7777"/>
+  <circle cx="731" cy="84" r="7" fill="#E8C26A"/>
+  <circle cx="754" cy="84" r="7" fill="#69B69D"/>
+  <text x="708" y="142" fill="#1D3831" font-family="Arial, sans-serif" font-size="16" font-weight="700">Сравнение предложений</text>
+  <rect x="708" y="162" width="380" height="74" rx="14" fill="#E3F2EC"/>
+  <text x="728" y="188" fill="#557269" font-family="Arial, sans-serif" font-size="13">Предложение A</text>
+  <text x="728" y="218" fill="#176B5B" font-family="Arial, sans-serif" font-size="30" font-weight="800">$4,620</text>
+  <text x="935" y="188" fill="#557269" font-family="Arial, sans-serif" font-size="13">Предложение B</text>
+  <text x="935" y="218" fill="#176B5B" font-family="Arial, sans-serif" font-size="30" font-weight="800">$3,980</text>
+  <rect x="708" y="252" width="380" height="42" rx="10" fill="#176B5B"/>
+  <text x="790" y="279" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="700">Выгоднее предложение A</text>
+  <rect x="708" y="312" width="380" height="22" rx="11" fill="#D9E9E3"/>
+  <rect x="708" y="312" width="286" height="22" rx="11" fill="#69B69D"/>
+</svg>

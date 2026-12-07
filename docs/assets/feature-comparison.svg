@@ -1,0 +1,26 @@
+<svg width="900" height="520" viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF6F3"/>
+      <stop offset="1" stop-color="#DCEDE7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" rx="24" fill="url(#bg)"/>
+  <rect x="54" y="54" width="792" height="412" rx="22" fill="white"/>
+  <text x="92" y="104" fill="#17372F" font-family="Arial, sans-serif" font-size="26" font-weight="800">Сравнение предложений</text>
+  <text x="92" y="137" fill="#647A73" font-family="Arial, sans-serif" font-size="15">Оценка до налогов за один месяц</text>
+  <rect x="92" y="176" width="336" height="226" rx="18" fill="#F1F7F5" stroke="#D6E6E0"/>
+  <rect x="472" y="176" width="336" height="226" rx="18" fill="#E6F3EE" stroke="#B8D9CD"/>
+  <text x="120" y="218" fill="#647A73" font-family="Arial, sans-serif" font-size="16">Предложение A</text>
+  <text x="120" y="278" fill="#176B5B" font-family="Arial, sans-serif" font-size="44" font-weight="800">$4,620</text>
+  <text x="120" y="310" fill="#647A73" font-family="Arial, sans-serif" font-size="14">за месяц до налогов</text>
+  <rect x="120" y="340" width="280" height="12" rx="6" fill="#D8E5E0"/>
+  <rect x="120" y="340" width="260" height="12" rx="6" fill="#176B5B"/>
+  <text x="500" y="218" fill="#647A73" font-family="Arial, sans-serif" font-size="16">Предложение B</text>
+  <text x="500" y="278" fill="#176B5B" font-family="Arial, sans-serif" font-size="44" font-weight="800">$3,980</text>
+  <text x="500" y="310" fill="#647A73" font-family="Arial, sans-serif" font-size="14">за месяц до налогов</text>
+  <rect x="500" y="340" width="280" height="12" rx="6" fill="#D8E5E0"/>
+  <rect x="500" y="340" width="224" height="12" rx="6" fill="#69A594"/>
+  <rect x="285" y="425" width="330" height="54" rx="27" fill="#176B5B"/>
+  <text x="360" y="459" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="700">A лучше на $640</text>
+</svg>

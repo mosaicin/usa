@@ -113,9 +113,7 @@ TruckStart USA создаётся как независимый open-source ин
 
 <div align="center">
 
-<a href="https://github.com/mosaicin/usa/issues/new?title=Поддержать%20проект">
- <img src="https://img.shields.io/badge/Поддержать-проект-176B5B?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Поддержать проект">
-</a>
+**Карта OZON: `2204 **** **** 5379`**
 
 </div>
 

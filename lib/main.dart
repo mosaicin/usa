@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:usa_trucker_mvp/features/offer_comparison/offer_comparison_page.dart';
 import 'package:usa_trucker_mvp/features/carrier_check/carrier_check_page.dart';
 import 'package:usa_trucker_mvp/features/contract_checklist/contract_checklist_page.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 void main() {
   runApp(const TruckerApp());
@@ -139,19 +138,40 @@ class HomePage extends StatelessWidget {
 class _SupportCard extends StatelessWidget {
   const _SupportCard();
 
-  Future<void> _openSupportRequest(BuildContext context) async {
-    final uri = Uri.parse(
-      'https://github.com/mosaicin/usa/issues/new'
-      '?title=Поддержать%20проект',
-    );
-    final opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
-    if (!opened && context.mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Не удалось открыть страницу поддержки'),
+  Future<void> _showSupportDetails(BuildContext context) async {
+    await showDialog<void>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Поддержать проект'),
+        content: const Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('Карта для перевода в приложении OZON:'),
+            SizedBox(height: 12),
+            SelectableText(
+              '2204 **** **** 5379',
+              style: TextStyle(
+                fontSize: 20,
+                fontWeight: FontWeight.bold,
+                letterSpacing: 1,
+              ),
+            ),
+            SizedBox(height: 12),
+            Text(
+              'Полный номер показывается владельцу при переводе через '
+              'приложение банка или OZON.',
+            ),
+          ],
         ),
-      );
-    }
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(),
+            child: const Text('Закрыть'),
+          ),
+        ],
+      ),
+    );
   }
 
   @override
@@ -166,10 +186,10 @@ class _SupportCard extends StatelessWidget {
         leading: const Icon(Icons.favorite_outline),
         title: const Text('Поддержать проект'),
         subtitle: const Text(
-          'Помогите серверу и новым функциям — способ поддержки можно выбрать здесь',
+          'Помогите серверу и новым функциям — карта OZON 2204 **** **** 5379',
         ),
         trailing: const Icon(Icons.open_in_new),
-        onTap: () => _openSupportRequest(context),
+        onTap: () => _showSupportDetails(context),
       ),
     );
   }

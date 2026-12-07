@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:usa_trucker_mvp/features/offer_comparison/offer_comparison_page.dart';
+import 'package:usa_trucker_mvp/features/carrier_check/carrier_check_page.dart';
+import 'package:usa_trucker_mvp/features/contract_checklist/contract_checklist_page.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 void main() {
   runApp(const TruckerApp());
@@ -92,21 +95,29 @@ class HomePage extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
-          const _FeatureCard(
+          _FeatureCard(
             icon: Icons.verified_user_outlined,
             title: 'Проверить перевозчика',
             description: 'Найди компанию в официальных базах FMCSA',
-            detail: 'Проверка пока выполняется вручную: сверяй USDOT и '
-                'название компании в SAFER и Licensing & Insurance.',
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const CarrierCheckPage(),
+              ),
+            ),
           ),
           const SizedBox(height: 12),
-          const _FeatureCard(
+          _FeatureCard(
             icon: Icons.fact_check_outlined,
             title: 'Подготовиться к договору',
             description: 'Проверь ставку, удержания и оплату простоя',
-            detail: 'Перед подписанием уточни оплату холостых миль, '
-                'detention, layover, топлива, страховки и все удержания.',
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const ContractChecklistPage(),
+              ),
+            ),
           ),
+          const SizedBox(height: 24),
+          _SupportCard(),
           const SizedBox(height: 24),
           Card(
             color: Theme.of(context).colorScheme.secondaryContainer,
@@ -120,6 +131,45 @@ class HomePage extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+class _SupportCard extends StatelessWidget {
+  const _SupportCard();
+
+  Future<void> _openSupportRequest(BuildContext context) async {
+    final uri = Uri.parse(
+      'https://github.com/mosaicin/usa/issues/new'
+      '?title=Поддержать%20проект',
+    );
+    final opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
+    if (!opened && context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Не удалось открыть страницу поддержки'),
+        ),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      color: Theme.of(context).colorScheme.primaryContainer,
+      child: ListTile(
+        contentPadding: const EdgeInsets.symmetric(
+          horizontal: 18,
+          vertical: 10,
+        ),
+        leading: const Icon(Icons.favorite_outline),
+        title: const Text('Поддержать проект'),
+        subtitle: const Text(
+          'Помогите серверу и новым функциям — способ поддержки можно выбрать здесь',
+        ),
+        trailing: const Icon(Icons.open_in_new),
+        onTap: () => _openSupportRequest(context),
       ),
     );
   }

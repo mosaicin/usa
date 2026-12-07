@@ -111,12 +111,16 @@ TruckStart USA создаётся как независимый open-source ин
 поможет оплачивать хостинг, тестирование на устройствах и разработку следующих
 функций.
 
+<div align="center">
+
+<a href="https://github.com/mosaicin/usa/issues/new?title=Поддержать%20проект">
+ <img src="https://img.shields.io/badge/Поддержать-проект-176B5B?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Поддержать проект">
+</a>
+
+</div>
+
 > Наиболее полезные способы участия:
 > звезда репозитория, тестирование, issue с ошибкой или pull request.
-
-Если вы хотите предложить конкретную цель сбора или добавить страницу поддержки,
-укажите ссылку на Boosty, Patreon, Ko-fi или иной сервис — ссылку можно показать
-прямо в README.
 
 ## Участие
 
